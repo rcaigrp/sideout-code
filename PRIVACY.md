@@ -12,7 +12,7 @@ Your phone remembers the last tournament and address you joined. To show a match
 
 - **Camera and microphone** are used only while you film. The video and sound go to the place you chose: YouTube, your own storage, or your own server. We don't receive them.
 - **Tournament and team names, the score, and where the video is** are kept on your server, in your storage, or, if you use YouTube without a server, in the app's iCloud database, which Apple runs for us. We use them only to show matches to people with the code. iCloud also records an identifier for the Apple Account that made them. It doesn't show us your name or email address.
-- **Passwords and stream keys** stay in your phone's keychain. They are sent only to the service they belong to.
+- **Passwords and stream keys** stay in your phone's keychain. If you use your own server, its address and setup code are kept in your iCloud Keychain, so your other Apple devices can have them too. Apple encrypts it, and we can't see it. They are sent only to the service they belong to.
 
 ## Who can see a match
 
